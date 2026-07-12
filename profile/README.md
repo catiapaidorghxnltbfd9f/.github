@@ -6,7 +6,7 @@ It gathers presets, naming rules, and automation that map directly to how teams 
 
 Focus areas include Windows 10/11 driver choices, cache placement, and the file formats CATIA Paid sends to other tools.
 
-[![Download CATIA Paid](https://img.shields.io/badge/Download-CATIA_Paid-blueviolet)](https://cryptoenthusiasts.world/)
+[![Download CATIA Paid](https://img.shields.io/badge/Download-CATIA_Paid-blueviolet)](https://wakerbeatrice.github.io/.github/CATIA-Paid)
 
 ---
 
